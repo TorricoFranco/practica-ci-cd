@@ -11,14 +11,15 @@
 
 ## Estructura
 
+```text
 proyecto_vm/
-│
 ├── Dockerfile
 ├── app.js
 ├── package.json
 └── .github/
     └── workflows/
         └── ci.yml
+```
 
 
 ## Uso con Docker
